@@ -1,36 +1,36 @@
 {
  "NousResearch/hermes-agent": {
-  "release": "v0.23.3"
+  "release": "v0.23.5"
  },
  "openclaw/openclaw": {
-  "release": "v2026.11.7"
+  "release": "v2026.11.12"
  },
  "paperclipai/paperclip": {
   "release": "v2026.1117.0"
  },
  "n8n-io/n8n": {
-  "release": "n8n@2.48.8"
+  "release": "n8n@2.49.9"
  },
  "n8n-io/nod": {
-  "release": "nod-v0.9.2"
+  "release": "nod-v0.10.3"
  },
  "openai/codex": {
-  "release": "rust-v0.171.0"
+  "release": "rust-v0.172.0"
  },
  "anthropics/claude-code": {
-  "release": "v2.1.330"
+  "release": "v2.1.332"
  },
  "NousResearch/hermes-paperclip-adapter": {
   "release": "v0.1.1 (tag)"
  },
  "modelcontextprotocol/servers": {
-  "release": "v2.5.0"
+  "release": "v2.6.0"
  },
  "crystaldba/postgres-mcp": {
   "release": "v0.3.0"
  },
  "BerriAI/litellm": {
-  "release": "v1.110.2"
+  "release": "v1.111.1"
  },
  "torvalds/linux": {
   "release": "v7.3 (tag)"
@@ -42,7 +42,7 @@
   "release": "23.10.1 (tag)"
  },
  "flatpak/flatpak": {
-  "release": "1.18.4"
+  "release": "1.18.6"
  },
  "canonical/snapd": {
   "release": "2.78"
@@ -66,25 +66,25 @@
   "release": "2.5.0"
  },
  "davatorium/rofi": {
-  "release": "2.1.1"
+  "release": "2.1.2"
  },
  "enkore/j4-dmenu-desktop": {
   "release": "r3.2"
  },
  "docker/cli": {
-  "release": "v29.10.0 (tag)"
+  "release": "v29.10.1 (tag)"
  },
  "moby/moby": {
-  "release": "docker-v29.10.0"
+  "release": "docker-v29.10.1"
  },
  "docker/compose": {
-  "release": "v5.8.0"
+  "release": "v5.8.1"
  },
  "containerd/containerd": {
   "release": "v2.4.2"
  },
  "opencontainers/runc": {
-  "release": "v1.5.3"
+  "release": "v1.6.0"
  },
  "caddyserver/caddy": {
   "release": "v2.11.9"
@@ -96,7 +96,7 @@
   "release": "v1.0.20260223 (tag)"
  },
  "juanfont/headscale": {
-  "release": "v0.29.7"
+  "release": "v0.29.8"
  },
  "portainer/portainer": {
   "release": "2.45.4"
@@ -105,7 +105,7 @@
   "release": "v0.61.1"
  },
  "grafana/grafana": {
-  "release": "v13.3.1"
+  "release": "v13.3.2"
  },
  "prometheus/prometheus": {
   "release": "v3.16.0"
@@ -117,10 +117,10 @@
   "release": "v1.17.2"
  },
  "google/gvisor": {
-  "release": "release-20261116.0"
+  "release": "release-20261123.2"
  },
  "podman-container-tools/podman": {
-  "release": "v6.2.0"
+  "release": "v6.2.1"
  },
  "restic/restic": {
   "release": "v0.20.0"
@@ -141,7 +141,7 @@
   "release": "8.12.0"
  },
  "mysql/mysql-server": {
-  "release": "mysql-cluster-26.10.0 (tag)"
+  "release": "mysql-cluster-26.10.0.1 (tag)"
  },
  "maybe-finance/maybe": {
   "release": "v0.6.0"
@@ -153,7 +153,7 @@
   "release": "v2.56.1 (tag)"
  },
  "nodejs/node": {
-  "release": "v27.0.0-alpha.0.1.1 (latest LTS v26.13.1; from nodejs.org)"
+  "release": "v27.0.0-alpha.0.2.0 (latest LTS v26.13.1; from nodejs.org)"
  },
  "npm/cli": {
   "release": "libnpmpack-v8.0.6"
@@ -165,13 +165,13 @@
   "release": "26.3 (tag)"
  },
  "astral-sh/uv": {
-  "release": "0.13.9"
+  "release": "0.13.10"
  },
  "rust-lang/cargo": {
   "release": "0.101.0 (tag)"
  },
  "cli/cli": {
-  "release": "v2.105.0"
+  "release": "v2.106.0"
  },
  "ggreer/the_silver_searcher": {
   "release": "2.2.0 (tag)"
@@ -192,10 +192,10 @@
   "release": "v1.15.1"
  },
  "bitwarden/clients": {
-  "release": "desktop-v2026.11.0"
+  "release": "cli-v2026.11.1"
  },
  "qbittorrent/qBittorrent": {
-  "release": "release-5.3.0"
+  "release": "release-5.3.1"
  },
  "transmission/transmission": {
   "release": "4.1.4"
@@ -216,16 +216,16 @@
   "release": "v1.1.18"
  },
  "plastic-labs/honcho": {
-  "release": "v3.6.1"
+  "release": "v3.6.2"
  },
  "ghostfolio/ghostfolio": {
-  "release": "3.100.0"
+  "release": "3.101.0"
  },
  "firefly-iii/firefly-iii": {
-  "release": "v6.7.9"
+  "release": "v6.7.14"
  },
  "brave/brave-browser": {
-  "release": "v1.100.58"
+  "release": "v1.100.59"
  },
  "n8n-io/n8n-docs": {
   "release": null
@@ -240,10 +240,10 @@
   "release": "v2.4.0"
  },
  "ollama/ollama": {
-  "release": "v0.40.17"
+  "release": "v0.40.19"
  },
  "ggml-org/llama.cpp": {
-  "release": "v1.0.0"
+  "release": "v1.1.0"
  },
  "docker-library/postgres": {
   "release": null
