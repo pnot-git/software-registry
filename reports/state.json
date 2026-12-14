@@ -1,36 +1,36 @@
 {
  "NousResearch/hermes-agent": {
-  "release": "v0.23.6"
+  "release": "v1.0.4"
  },
  "openclaw/openclaw": {
-  "release": "v2026.12.4"
+  "release": "v2026.12.11"
  },
  "paperclipai/paperclip": {
-  "release": "v2026.1202.0"
+  "release": "v2026.1207.0"
  },
  "n8n-io/n8n": {
-  "release": "n8n@3.4.5"
+  "release": "n8n@3.5.8"
  },
  "n8n-io/nod": {
-  "release": "nod-v0.10.9"
+  "release": "nod-v0.10.16"
  },
  "openai/codex": {
-  "release": "rust-v0.174.0"
+  "release": "rust-v0.177.4"
  },
  "anthropics/claude-code": {
-  "release": "v2.1.337"
+  "release": "v2.1.346"
  },
  "NousResearch/hermes-paperclip-adapter": {
   "release": "v0.1.1 (tag)"
  },
  "modelcontextprotocol/servers": {
-  "release": "v2.7.0"
+  "release": "v2.8.0"
  },
  "crystaldba/postgres-mcp": {
   "release": "v0.3.0"
  },
  "BerriAI/litellm": {
-  "release": "v1.112.2"
+  "release": "v1.113.4"
  },
  "torvalds/linux": {
   "release": "v7.3 (tag)"
@@ -72,10 +72,10 @@
   "release": "r3.2"
  },
  "docker/cli": {
-  "release": "v29.10.1 (tag)"
+  "release": "v29.10.2 (tag)"
  },
  "moby/moby": {
-  "release": "docker-v29.10.1"
+  "release": "docker-v29.10.2"
  },
  "docker/compose": {
   "release": "v5.8.1"
@@ -90,7 +90,7 @@
   "release": "v2.11.9"
  },
  "tailscale/tailscale": {
-  "release": "v1.106.4"
+  "release": "v1.106.5"
  },
  "WireGuard/wireguard-tools": {
   "release": "v1.0.20260223 (tag)"
@@ -99,16 +99,16 @@
   "release": "v0.29.8"
  },
  "portainer/portainer": {
-  "release": "2.45.4"
+  "release": "2.45.5"
  },
  "google/cadvisor": {
   "release": "v0.61.1"
  },
  "grafana/grafana": {
-  "release": "v13.3.2"
+  "release": "v13.4.0"
  },
  "prometheus/prometheus": {
-  "release": "v3.16.0"
+  "release": "v3.17.0"
  },
  "prometheus/node_exporter": {
   "release": "v1.13.1"
@@ -117,7 +117,7 @@
   "release": "v1.17.3"
  },
  "google/gvisor": {
-  "release": "release-20261130.0"
+  "release": "release-20261207.4"
  },
  "podman-container-tools/podman": {
   "release": "v6.2.1"
@@ -126,19 +126,19 @@
   "release": "v0.20.0"
  },
  "healthchecks/healthchecks": {
-  "release": "v5.0.3"
+  "release": "v5.1"
  },
  "postgres/postgres": {
   "release": "REL_19_0 (tag)"
  },
  "pgvector/pgvector": {
-  "release": "v0.8.7 (tag)"
+  "release": "v1.0.0 (tag)"
  },
  "pgadmin-org/pgadmin4": {
-  "release": "REL-9_19 (tag)"
+  "release": "REL-9_20 (tag)"
  },
  "redis/redis": {
-  "release": "8.12.1"
+  "release": "8.12.2"
  },
  "mysql/mysql-server": {
   "release": "mysql-cluster-26.10.0.1 (tag)"
@@ -147,31 +147,31 @@
   "release": "v0.6.0"
  },
  "we-promise/sure": {
-  "release": "v2026.11.30"
+  "release": "v2026.12.9"
  },
  "git/git": {
   "release": "v2.56.1 (tag)"
  },
  "nodejs/node": {
-  "release": "v27.0.0-alpha.0.2.0 (latest LTS v26.14.0; from nodejs.org)"
+  "release": "v27.0.0-alpha.0.3.0 (latest LTS v26.15.0; from nodejs.org)"
  },
  "npm/cli": {
   "release": "libnpmpack-v8.0.6"
  },
  "python/cpython": {
-  "release": "v3.15.2 (tag)"
+  "release": "v3.15.3 (tag)"
  },
  "pypa/pip": {
-  "release": "26.3 (tag)"
+  "release": "26.3.1 (tag)"
  },
  "astral-sh/uv": {
-  "release": "0.13.13"
+  "release": "0.13.15"
  },
  "rust-lang/cargo": {
   "release": "0.101.0 (tag)"
  },
  "cli/cli": {
-  "release": "v2.106.1"
+  "release": "v2.107.0"
  },
  "ggreer/the_silver_searcher": {
   "release": "2.2.0 (tag)"
@@ -192,13 +192,13 @@
   "release": "v1.15.1"
  },
  "bitwarden/clients": {
-  "release": "cli-v2026.11.1"
+  "release": "web-v2026.11.3"
  },
  "qbittorrent/qBittorrent": {
   "release": "release-5.3.1"
  },
  "transmission/transmission": {
-  "release": "4.1.4"
+  "release": "4.1.5"
  },
  "deluge-torrent/deluge": {
   "release": "deluge-2.2.0 (tag)"
@@ -210,7 +210,7 @@
   "release": "33.0.3"
  },
  "Genymobile/scrcpy": {
-  "release": "v5.0.1"
+  "release": "v5.1"
  },
  "ventoy/Ventoy": {
   "release": "v1.1.19"
@@ -219,13 +219,13 @@
   "release": "v3.8.0"
  },
  "ghostfolio/ghostfolio": {
-  "release": "3.103.0"
+  "release": "3.105.0"
  },
  "firefly-iii/firefly-iii": {
-  "release": "v6.7.15"
+  "release": "v6.7.18"
  },
  "brave/brave-browser": {
-  "release": "v1.100.62"
+  "release": "v1.101.63"
  },
  "n8n-io/n8n-docs": {
   "release": null
@@ -237,10 +237,10 @@
   "release": "v2.3.0"
  },
  "modelcontextprotocol/typescript-sdk": {
-  "release": "v2.4.0"
+  "release": "v2.5.0"
  },
  "ollama/ollama": {
-  "release": "v0.40.21"
+  "release": "v0.40.22"
  },
  "ggml-org/llama.cpp": {
   "release": "v1.1.1"
